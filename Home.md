@@ -16,8 +16,7 @@ Go to **Admin Panel > Social Login > Settings > General**
 
 Select **Yes** option in order to allow customers to sign in quickly via social channels they are using.
 
-Setting popup effect
-^^^^^^^^^^^^^^^^^^^^^^^^
+### Setting popup effect
 
 Go to **Admin Panel > Social Login > Settings > General**
 
@@ -27,8 +26,7 @@ Admin can choose one of nice effects as you need by block in Popup Effect field.
 
 ![](https://lh3.googleusercontent.com/mqyPNwc9G-GHUWy3GR_ffXq__gnp8VABmBQCCBg5ARvi4jV6hRtvtF9gsua4kfU2NlyNO-m2lW2nQKXT0iTpbsKw-AmJLSqXwzgHOl4ZimEfAmABJjkrrLDh7o65bgTP_S4gS9EY)
 
-Custom color of checkbox
-^^^^^^^^^^^^^^^^^^^^^^^^^^
+### Custom color of checkbox
 
 Go to **Admin Panel > Social Login > Settings > General**
 
@@ -43,8 +41,7 @@ Especially, now we also support you 9th color that you can freely custom depends
 Facebook Sign in
 ------------------------
 
-How to configure Facebook
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to configure Facebook
 
 Go to **Admin Panel > Social Login > Settings > Facebook**
 
@@ -54,8 +51,7 @@ Go to **Admin Panel > Social Login > Settings > Facebook**
 
 * If customers login via Facebook App, you can send email notification about their account’s password on your site or not, that depends on setting in Send Password to Customer field.
 
-Login using Facebook
-^^^^^^^^^^^^^^^^^^^^^^^
+### Login using Facebook
 
 ![](https://i.imgur.com/5zYCdnw.png)
 
@@ -64,8 +60,7 @@ The login box will display as popup checkbox after clicking on Facebook Sign In 
 Google Sign In
 -------------------
 
-How to configure Google
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to configure Google
 
 Go to **Admin Panel > Social Login > Settings > Google**
 
@@ -75,8 +70,7 @@ Go to **Admin Panel > Social Login > Settings > Google**
 
 * If customers login via Google, you can send email notification about their account’s password on your site or not, that depends on setting in Send Password to Customer field.
 
-Login using Google
-^^^^^^^^^^^^^^^^^^^
+### Login using Google
 
 ![](https://lh4.googleusercontent.com/GNyP6B4ymHuWqWFjvKcQ08ddZAvjRghKqTqRhTvKZrTNvqB6fjwbdUDITUnU-RAj0zPEVXOoys8s58Kk2nWtmdc1r4Jd5Jzm_h6n0y9g6KD_dL9BvqEOvRkZwPnTuvpAeUer5qRU)
 
@@ -85,8 +79,7 @@ The login box will display as popup checkbox after clicking on Google Sign In bu
 Twitter Sign In
 ------------------
 
-How to configure Twitter
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to configure Twitter
 
 Go to **Admin Panel > Social Login > Settings > Twitter**
 
@@ -96,8 +89,7 @@ Go to **Admin Panel > Social Login > Settings > Twitter**
 
 * If customers login via Twitter, you can send email notification about their account’s password on your site or not, that depends on setting in Send Password to Customer field.
 
-Login using Twitter
-^^^^^^^^^^^^^^^^^^^^^
+### Login using Twitter
 
 ![](https://i.imgur.com/fYF1sRc.png)
 
@@ -106,8 +98,7 @@ The login box will display as popup checkbox after clicking on Twitter Sign In b
 LinkedIn Sign In
 --------------------
 
-How to configure LinkedIn
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to configure LinkedIn
 
 Go to **Admin Panel > Social Login > Settings > LinkedIn**
 
@@ -117,8 +108,7 @@ Go to **Admin Panel > Social Login > Settings > LinkedIn**
 
 * If customers login via LinkedIn, you can send email notification about their account’s password on your site or not, that depends on setting in Send Password to Customer field.
 
-Login using LinkedIn
-^^^^^^^^^^^^^^^^^^^^^^^^^
+### Login using LinkedIn
 
 ![](https://lh4.googleusercontent.com/NX99PDte4fQ1VseiAa7xp3X1MNLHcSPtz05dhv2NUHoB_bPOd9zUqNArul59r-xnSZMpzqQzraD1QXwhgHr1pJvoNcgpcZRr_IG49xVj7yd8gqHnyJKoefEJTvyJNm7JPgpFg3K4)
 
@@ -127,8 +117,7 @@ The login box will display as popup checkbox after clicking on LinkedIn Sign In 
 Instagram Sign In
 ---------------------
 
-How to configure Instagram
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+### How to configure Instagram
 
 Go to **Admin Panel > Social Login > Settings > Instagram**
 
@@ -138,8 +127,7 @@ Go to **Admin Panel > Social Login > Settings > Instagram**
 
 * If customers login via Instagram, you can send email notification about their account’s password on your site or not, that depends on setting in Send Password to Customer field.
 
-Login using Instagram
-^^^^^^^^^^^^^^^^^^^^^^^^^
+### Login using Instagram
 
 ![](https://lh4.googleusercontent.com/f-xIUZUBX_YHjg2DnDmAQXKKiHkelSND8HlzjhJ9xeTpEwa5Rl5ys9cnfI2Zk98FT6hMVPr2G9lNNnXFZX4C6kiSp4Jv8B0gxerwxsJdkkHUeiBC_JfhRqUc3cKIfFJBwObpPELh)
 
