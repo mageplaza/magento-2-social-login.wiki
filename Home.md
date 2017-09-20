@@ -7,9 +7,7 @@ Login to Magento Admin and do as the following:
 General Configuration
 -----------------------
 
-Enable the module
-^^^^^^^^^^^^^^^^^^^^^
-
+### Enable the module
 Go to **Admin Panel > Social Login > Settings > General**
 
 ![social](https://lh5.googleusercontent.com/vOKjwZnQ0TXvRBTMnB71VbYY3VN2Og0AMZSeCCZU3GVInDfDXoM1ENA4ZAHxkLr2oP5v-C-wrSuF-sE5r42c94k5NxF6qsSaR2W8lSNejzjVyfYW4ITy_-kf9L57GqYCTfeIzvIq)
